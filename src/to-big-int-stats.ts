@@ -1,7 +1,7 @@
 import type { BigIntStats, Stats, StatsBase } from 'fs';
 import JSBI from 'jsbi-compat';
 
-import BigIntStatsEmulated from './BigIntStats.ts';
+import BigIntStatsEmulated from './big-int-stats.ts';
 
 const kNsPerMsBigInt = JSBI.BigInt(10 ** 6);
 

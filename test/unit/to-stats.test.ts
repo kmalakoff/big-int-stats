@@ -9,7 +9,7 @@ import normalizeStats from 'normalize-stats';
 import path from 'path';
 import url from 'url';
 import { stringEndsWith } from '../lib/compat.ts';
-import verifyStats from '../lib/verifyStats.ts';
+import verifyStats from '../lib/verify-stats.ts';
 
 const __dirname = path.dirname(typeof __filename !== 'undefined' ? __filename : url.fileURLToPath(import.meta.url));
 const TEST_DIR = path.resolve(path.join(__dirname, '..', '..', '.tmp', 'test'));
